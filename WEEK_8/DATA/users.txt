@@ -1,0 +1,11 @@
+id,username,password_hash,name,email
+1,cyberhawk,$2b$12$abc123...,Aditi Sharma,aditi.sharma@example.com
+2,netwatcher,$2b$12$def456...,Omar Al-Farsi,omar.farsi@example.com
+3,datadiver,$2b$12$ghi789...,Rajiv Menon,rajiv.menon@example.com
+4,sysguardian,$2b$12$jkl012...,Lina Petrova,lina.petrova@example.com
+5,infosecpro,$2b$12$mno345...,Chen Wei,chen.wei@example.com
+6,threathunter,$2b$12$pqr678...,Fatima Khan,fatima.khan@example.com
+7,logmaster,$2b$12$stu901...,Carlos Rivera,carlos.rivera@example.com
+8,packetninja,$2b$12$vwx234...,Emily Johnson,emily.johnson@example.com
+9,dataseer,$2b$12$yz5678...,Ahmed Hassan,ahmed.hassan@example.com
+10,syswatch,$2b$12$abc890...,Sofia Dimitrov,sofia.dimitrov@example.com

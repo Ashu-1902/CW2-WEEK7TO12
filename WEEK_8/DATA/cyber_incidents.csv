@@ -1,0 +1,11 @@
+id,title,severity,status,date
+1,Ransomware attack on server 3,High,open,2025-11-20
+2,Phishing email campaign,Medium,closed,2025-10-15
+3,Unauthorized access attempt,High,open,2025-11-25
+4,Malware detected in endpoint,Low,resolved,2025-11-10
+5,SQL injection on web portal,High,open,2025-09-30
+6,DDOS attack on firewall,High,closed,2025-08-12
+7,Insider data leak,Medium,open,2025-07-05
+8,Zero-day exploit detected,Critical,open,2025-11-01
+9,Brute force login attempts,Medium,resolved,2025-10-28
+10,Unpatched vulnerability alert,Low,open,2025-11-23
