@@ -1,0 +1,11 @@
+id,title,priority,status,created_date
+1,VPN not connecting,High,open,2025-11-24
+2,Printer setup request,Low,resolved,2025-11-18
+3,Email sync issue,Medium,closed,2025-11-22
+4,Software installation approval,Medium,open,2025-11-25
+5,Password reset request,Low,resolved,2025-11-15
+6,Slow network performance,High,open,2025-11-20
+7,Account lockout issue,Medium,resolved,2025-11-19
+8,New hardware request,Low,open,2025-11-21
+9,Database access permission,High,closed,2025-11-23
+10,Two-factor authentication setup,Medium,open,2025-11-25

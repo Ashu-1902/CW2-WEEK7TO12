@@ -1,0 +1,11 @@
+id,name,source,category,size,type
+1,Threat Intelligence Feed,FireEye API,Cyber Threat,1200,JSON
+2,Employee Access Logs,Internal Server,IT Logs,850,CSV
+3,Incident Reports Archive,SIEM Export,Reports,3000,PDF
+4,Vulnerability DB Snapshot,NVD,Vulnerability,1500,XML
+5,Network Traffic Samples,Wireshark Capture,Traffic,2200,PCAP
+6,Malware Signatures,Kaspersky DB,Threat Intel,950,TXT
+7,Patch Management Records,Internal IT,Updates,400,CSV
+8,Cloud Access Logs,AWS CloudTrail,Logs,1800,JSON
+9,Email Security Reports,Proofpoint,Reports,600,PDF
+10,IoT Device Data,Custom Sensors,Telemetry,2750,CSV
