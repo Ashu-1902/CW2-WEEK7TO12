@@ -5,6 +5,10 @@ from myapp.data.incidents import get_all_incidents
 from myapp.data.tickets import get_all_tickets
 from myapp.data.datasets import get_all_datasets
 from openai import OpenAI
+from myapp.utils.ui import set_app_theme
+
+set_app_theme()
+
 
 if "logged_in" not in st.session_state or not st.session_state.logged_in:
     st.error("You must log in first")

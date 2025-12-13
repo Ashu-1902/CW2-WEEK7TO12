@@ -1,4 +1,5 @@
 import os, sys
+
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 import streamlit as st
@@ -15,8 +16,11 @@ from myapp.data.datasets import (
     update_dataset_size, update_dataset_category,
     delete_dataset
 )
+from myapp.utils.ui import set_app_theme
 
-# ---------------- AUTH CHECK ----------------
+set_app_theme()
+
+
 if "logged_in" not in st.session_state or not st.session_state.logged_in:
     st.error("You must log in first")
     st.stop()

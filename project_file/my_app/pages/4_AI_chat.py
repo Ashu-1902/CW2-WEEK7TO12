@@ -1,5 +1,9 @@
 import streamlit as st
 from openai import OpenAI
+from myapp.utils.ui import set_app_theme
+
+set_app_theme()
+
 
 if "logged_in" not in st.session_state or not st.session_state.logged_in:
     st.error("You must log in first")

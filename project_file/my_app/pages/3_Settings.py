@@ -5,6 +5,9 @@ from myapp.data.users import (
     hash_password,
 )
 import bcrypt
+from myapp.utils.ui import set_app_theme
+
+set_app_theme()
 
 st.set_page_config(page_title="Settings", page_icon="⚙️")
 
