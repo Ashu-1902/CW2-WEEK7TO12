@@ -1,11 +1,5 @@
 import streamlit as st
-
-from myapp.data.users import (
-    get_user_by_username,
-    insert_user,
-    hash_password,
-    authenticate_user
-)
+from myapp.services.auth_manager import AuthManager
 from myapp.utils.ui import set_app_theme
 
 set_app_theme()
@@ -67,17 +61,18 @@ with tab_login:
     password = st.text_input("Password", type="password", key="login_pass")
 
     if st.button("Log in"):
-        if authenticate_user(username, password):
-            user = get_user_by_username(username)
+        user = AuthManager.login(username, password)
 
+        if user:
             st.session_state.logged_in = True
-            st.session_state.username = username
-            st.session_state.role = user[3] if len(user) > 3 else "user"
-
+            st.session_state.username = user.username
+            st.session_state.role = user.role
             st.success("Login successful!")
             st.rerun()
         else:
             st.error("Invalid username or password.")
+
+       
 
 
 with tab_register:
@@ -94,9 +89,7 @@ with tab_register:
         elif new_pass != confirm_pass:
             st.error("Passwords do not match.")
         else:
-            hashed_pw = hash_password(new_pass)
-
-            success = insert_user(new_user, hashed_pw, role)
+            success = AuthManager.register(new_user, new_pass, role)
 
             if success:
                 st.success("Account created successfully! You can log in now.")
